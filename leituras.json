@@ -220,6 +220,17 @@
     "series": "Viriconium (omnibus)"
   },
   {
+    "title": "Efeito de Rede",
+    "author": "Martha Wells",
+    "status": "Lido",
+    "comprado": "Sim",
+    "year": "2026",
+    "month": "Outubro",
+    "rating": "4",
+    "genero": "Ficção Científica",
+    "series": "Diários de um Robô-Assassino #5"
+  },
+  {
     "title": "The Tapestry of Fate",
     "author": "S. A. Chakraborty",
     "status": "Lido",
@@ -262,6 +273,17 @@
     "month": "Julho",
     "rating": "",
     "genero": "Ficção Científica",
+    "series": ""
+  },
+  {
+    "title": "Entre Fogo e Sangue",
+    "author": "Christopher Buehlman",
+    "status": "Lido",
+    "comprado": "Sim",
+    "year": "2026",
+    "month": "Junho",
+    "rating": "5",
+    "genero": "Fantasia Histórica",
     "series": ""
   },
   {
