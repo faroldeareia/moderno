@@ -16,7 +16,11 @@
     <loc>https://faroldeareia.com/log.html</loc>
     <priority>0.80</priority>
   </url>
-
+<url>
+    <loc>https://faroldeareia.com/bio.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.90</priority>
+  </url>
   <url><loc>https://faroldeareia.com/contos/monstroneve.html</loc></url>
   <url><loc>https://faroldeareia.com/contos/macacobarulho.html</loc></url>
   <url><loc>https://faroldeareia.com/contos/roncogigante.html</loc></url>
@@ -51,7 +55,6 @@
   <url><loc>https://faroldeareia.com/contos/fronteiras.html</loc></url>
   <url><loc>https://faroldeareia.com/contos/borboletas.html</loc></url>
   <url><loc>https://faroldeareia.com/contos/testemunho.html</loc></url>
-
   <url><loc>https://faroldeareia.com/contos/monstroneve_en.html</loc></url>
   <url><loc>https://faroldeareia.com/contos/macacobarulho_en.html</loc></url>
   <url><loc>https://faroldeareia.com/contos/roncogigante_en.html</loc></url>
