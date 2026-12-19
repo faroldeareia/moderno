@@ -1,8 +1,7 @@
 document.addEventListener('DOMContentLoaded', () => {
     const galleryCards = document.querySelectorAll('.gallery-card');
     const modal = document.getElementById('gallery-lightbox');
-    
-    // Se não houver galeria ou modal nesta página, não faz nada
+
     if (galleryCards.length === 0 || !modal) return;
 
     const modalImg = document.getElementById('lightbox-image');
@@ -11,111 +10,84 @@ document.addEventListener('DOMContentLoaded', () => {
     const prevBtn = modal.querySelector('.lightbox-nav.prev');
     const nextBtn = modal.querySelector('.lightbox-nav.next');
 
-    let galleryData = []; // Array para guardar os dados
-    let currentIndex = 0; // Índice da imagem atual
+    const galleryData = [];
+    let currentIndex = 0;
 
-    // 1. Coleta os dados de todas as imagens e guarda no array
     galleryCards.forEach((card, index) => {
+        const isLocked = card.dataset.locked === 'true' || !card.dataset.src;
+
         galleryData.push({
-            src: card.dataset.src,       // Pega o link da imagem grande
-            caption: card.dataset.caption  // Pega a legenda
+            src: card.dataset.src || '',
+            caption: card.dataset.caption || '',
+            locked: isLocked
         });
 
-        // 2. Adiciona o listener de clique a cada card
-        card.addEventListener('click', () => {
+        if (isLocked) {
+            card.setAttribute('aria-disabled', 'true');
+        }
+
+        card.addEventListener('click', (e) => {
+            e.preventDefault();
+            if (galleryData[index].locked) return;
             openModal(index);
         });
     });
 
-    /**
-     * Abre o modal e mostra uma imagem específica
-     */
     function openModal(index) {
-        if (index < 0 || index >= galleryData.length) {
-            console.error("Índice da galeria fora dos limites.");
-            return;
-        }
-        
+        if (index < 0 || index >= galleryData.length) return;
+        const data = galleryData[index];
+        if (data.locked || !data.src) return;
+
         currentIndex = index;
-        const data = galleryData[currentIndex];
-        
         modalImg.src = data.src;
         modalCaption.textContent = data.caption;
-        
         modal.style.display = 'block';
         updateNavButtons();
     }
 
-    /**
-     * Fecha o modal
-     */
     function closeModal() {
         modal.style.display = 'none';
-        modalImg.src = ''; // Limpa o src para parar o carregamento (boa prática)
+        modalImg.src = '';
     }
 
-    /**
-     * Mostra a próxima imagem
-     */
     function showNext() {
-        if (currentIndex < galleryData.length - 1) {
-            openModal(currentIndex + 1);
+        for (let i = currentIndex + 1; i < galleryData.length; i++) {
+            if (!galleryData[i].locked && galleryData[i].src) {
+                openModal(i);
+                return;
+            }
         }
     }
 
-    /**
-     * Mostra a imagem anterior
-     */
     function showPrev() {
-        if (currentIndex > 0) {
-            openModal(currentIndex - 1);
+        for (let i = currentIndex - 1; i >= 0; i--) {
+            if (!galleryData[i].locked && galleryData[i].src) {
+                openModal(i);
+                return;
+            }
         }
     }
 
-    /**
-     * Esconde os botões de navegação se estiver no início ou fim
-     */
     function updateNavButtons() {
-        // Botão "anterior"
-        if (currentIndex === 0) {
-            prevBtn.classList.add('disabled');
-        } else {
-            prevBtn.classList.remove('disabled');
-        }
-        
-        // Botão "próximo"
-        if (currentIndex === galleryData.length - 1) {
-            nextBtn.classList.add('disabled');
-        } else {
-            nextBtn.classList.remove('disabled');
-        }
+        const hasPrev = galleryData.slice(0, currentIndex).some((item) => !item.locked && item.src);
+        const hasNext = galleryData.slice(currentIndex + 1).some((item) => !item.locked && item.src);
+
+        prevBtn.classList.toggle('disabled', !hasPrev);
+        nextBtn.classList.toggle('disabled', !hasNext);
     }
 
-    // 3. Listeners dos controles do Modal
     closeBtn.addEventListener('click', closeModal);
     nextBtn.addEventListener('click', showNext);
     prevBtn.addEventListener('click', showPrev);
 
-    // Clicar no fundo escuro para fechar
     modal.addEventListener('click', (e) => {
-        // Se o clique foi no próprio fundo (e não na imagem ou botões)
-        if (e.target === modal) {
-            closeModal();
-        }
+        if (e.target === modal) closeModal();
     });
 
-    // 4. Listeners do Teclado (Navegação)
     document.addEventListener('keydown', (e) => {
-        if (modal.style.display !== 'block') return; // Só funciona se o modal estiver aberto
-
-        if (e.key === 'Escape') {
-            closeModal();
-        }
-        if (e.key === 'ArrowRight') {
-            showNext();
-        }
-        if (e.key === 'ArrowLeft') {
-            showPrev();
-        }
+        if (modal.style.display !== 'block') return;
+        if (e.key === 'Escape') closeModal();
+        if (e.key === 'ArrowRight') showNext();
+        if (e.key === 'ArrowLeft') showPrev();
     });
 });
