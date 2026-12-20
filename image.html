@@ -104,4 +104,34 @@
 
             <!-- Card 11 -->
             <div class="gallery-card" data-src="asset/torre.webp" data-caption="Torre de TV digital">
-                <img src="asset/tb/torre.webp
+                <img src="asset/tb/torre.webp" alt="Torre de TV digital">
+                <p class="gallery-caption">Torre de TV digital / Digital TV tower</p>
+            </div>
+
+        </div> <!-- Fim do .book-grid -->
+
+    </main>
+
+    <footer class="main-footer">
+        <p>Original work - No AI - Thomas - Brasília 🇧🇷</p>
+    </footer>
+
+    <!--
+      Estrutura do Lightbox (Modal).
+      Fica escondido até o JS o ativar.
+    -->
+    <div id="gallery-lightbox" class="lightbox-modal">
+        <span class="lightbox-close">&times;</span>
+        <a class="lightbox-nav prev">&#10094;</a>
+        <a class="lightbox-nav next">&#10095;</a>
+        <div class="lightbox-content">
+            <img id="lightbox-image" src="" alt="Imagem ampliada">
+            <p id="lightbox-caption"></p>
+        </div>
+    </div>
+
+    <!-- Importa o NOVO script da galeria -->
+    <script src="gallery.js"></script>
+</body>
+
+</html>
