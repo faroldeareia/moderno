@@ -571,3 +571,9 @@ a { text-decoration: none; color: inherit; }
     .story-title { font-size: 2.2em; }
     .story-body { font-size: 1.15em; text-align: left; }
 }
+
+/* Links de contato (bio) */
+.social-links { list-style: none; padding: 0; margin: 20px 0 0; display: flex; flex-wrap: wrap; gap: 12px; }
+.social-links a { display: inline-flex; align-items: center; gap: 10px; padding: 10px 16px; border: 1px solid var(--glass-border); border-radius: 8px; background: var(--glass-bg); color: var(--text-main); text-decoration: none; font-family: var(--font-sans); font-size: 0.9em; transition: border-color 0.2s, color 0.2s; }
+.social-links a:hover { border-color: var(--accent); color: var(--accent); }
+.social-links i { width: 1.1em; text-align: center; color: var(--accent); }

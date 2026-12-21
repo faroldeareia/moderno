@@ -1,33 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://faroldeareia.com/</loc>
-    <priority>1.00</priority>
-  </url>
-  <url>
-    <loc>https://faroldeareia.com/text.html</loc>
-    <priority>0.90</priority>
-  </url>
-  <url>
-    <loc>https://faroldeareia.com/image.html</loc>
-    <priority>0.90</priority>
-  </url>
-  <url>
-    <loc>https://faroldeareia.com/log.html</loc>
-    <priority>0.80</priority>
-  </url>
-<url>
-    <loc>https://faroldeareia.com/bio.html</loc>
-    <lastmod>2026-12-18</lastmod>
-    <priority>0.90</priority>
-  </url>
+  <url><loc>https://faroldeareia.com/</loc></url>
+  <url><loc>https://faroldeareia.com/text.html</loc></url>
+  <url><loc>https://faroldeareia.com/image.html</loc></url>
+  <url><loc>https://faroldeareia.com/log.html</loc></url>
+  <url><loc>https://faroldeareia.com/bio.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://faroldeareia.com/contos/escolha.html</loc></url>
   <url><loc>https://faroldeareia.com/contos/monstroneve.html</loc></url>
   <url><loc>https://faroldeareia.com/contos/macacobarulho.html</loc></url>
   <url><loc>https://faroldeareia.com/contos/roncogigante.html</loc></url>
   <url><loc>https://faroldeareia.com/contos/passaro.html</loc></url>
+  <url><loc>https://faroldeareia.com/contos/peso.html</loc></url>
   <url><loc>https://faroldeareia.com/contos/maca.html</loc></url>
   <url><loc>https://faroldeareia.com/contos/antigo.html</loc></url>
   <url><loc>https://faroldeareia.com/contos/protocolo.html</loc></url>
+  <url><loc>https://faroldeareia.com/contos/arvores.html</loc></url>
   <url><loc>https://faroldeareia.com/contos/lamparinas.html</loc></url>
   <url><loc>https://faroldeareia.com/contos/rotina.html</loc></url>
   <url><loc>https://faroldeareia.com/contos/plantacao.html</loc></url>
@@ -53,15 +40,21 @@
   <url><loc>https://faroldeareia.com/contos/filhogulliver.html</loc></url>
   <url><loc>https://faroldeareia.com/contos/alem.html</loc></url>
   <url><loc>https://faroldeareia.com/contos/fronteiras.html</loc></url>
+  <url><loc>https://faroldeareia.com/contos/circo.html</loc></url>
+  <url><loc>https://faroldeareia.com/contos/pai.html</loc></url>
   <url><loc>https://faroldeareia.com/contos/borboletas.html</loc></url>
   <url><loc>https://faroldeareia.com/contos/testemunho.html</loc></url>
+  <url><loc>https://faroldeareia.com/contos/convite.html</loc></url>
+  <url><loc>https://faroldeareia.com/contos/escolha_en.html</loc></url>
   <url><loc>https://faroldeareia.com/contos/monstroneve_en.html</loc></url>
   <url><loc>https://faroldeareia.com/contos/macacobarulho_en.html</loc></url>
   <url><loc>https://faroldeareia.com/contos/roncogigante_en.html</loc></url>
   <url><loc>https://faroldeareia.com/contos/passaro_en.html</loc></url>
+  <url><loc>https://faroldeareia.com/contos/peso_en.html</loc></url>
   <url><loc>https://faroldeareia.com/contos/maca_en.html</loc></url>
   <url><loc>https://faroldeareia.com/contos/antigo_en.html</loc></url>
   <url><loc>https://faroldeareia.com/contos/protocolo_en.html</loc></url>
+  <url><loc>https://faroldeareia.com/contos/arvores_en.html</loc></url>
   <url><loc>https://faroldeareia.com/contos/lamparinas_en.html</loc></url>
   <url><loc>https://faroldeareia.com/contos/rotina_en.html</loc></url>
   <url><loc>https://faroldeareia.com/contos/plantacao_en.html</loc></url>
@@ -87,6 +80,9 @@
   <url><loc>https://faroldeareia.com/contos/filhogulliver_en.html</loc></url>
   <url><loc>https://faroldeareia.com/contos/alem_en.html</loc></url>
   <url><loc>https://faroldeareia.com/contos/fronteiras_en.html</loc></url>
+  <url><loc>https://faroldeareia.com/contos/circo_en.html</loc></url>
+  <url><loc>https://faroldeareia.com/contos/pai_en.html</loc></url>
   <url><loc>https://faroldeareia.com/contos/borboletas_en.html</loc></url>
   <url><loc>https://faroldeareia.com/contos/testemunho_en.html</loc></url>
+  <url><loc>https://faroldeareia.com/contos/convite_en.html</loc></url>
 </urlset>
