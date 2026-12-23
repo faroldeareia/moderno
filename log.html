@@ -36,6 +36,7 @@
             <button class="tab-btn active-tab" data-target="entropy-log">Log</button>
             <button class="tab-btn" data-target="data-library">Bookcase</button>
             <button class="tab-btn" data-target="data-stats">Constellations</button>
+            <button class="tab-btn" data-target="museum">Museum</button>
         </nav>
 
         <!-- ABA 1: DIÁRIO -->
@@ -173,6 +174,21 @@
             </div>
         </div>
 
+        <!-- ABA 4: MUSEU. Para uma sala nova, copie o <article> e troque o endereço depois do # (e acrescente a sala no pc.html) -->
+        <div id="museum" class="tab-content" lang="pt-BR">
+            <section class="log-container">
+
+                <article class="log-entry">
+                    <span class="log-date">2005 – 2008</span>
+                    <div class="log-content">
+                        <h3><a href="pc.html#kerosene" data-tubo>kerosene.motime</a></h3>
+                        <p>Meu blog pessoal entre outubro de 2005 e maio de 2008, recuperado do Archive Web.</p>
+                    </div>
+                </article>
+
+            </section>
+        </div>
+
     </main>
 
     <footer class="main-footer">
@@ -180,6 +196,13 @@
     </footer>
 
     <script src="script.js"></script>
+    <script src="js/tubo.js"></script>
+    <script>
+        /* log.html#museum abre direto na aba do museu */
+        document.addEventListener('DOMContentLoaded', () => {
+            if (location.hash === '#museum') { document.querySelector('[data-target="museum"]').click(); window.scrollTo(0, 0); }
+        });
+    </script>
 </body>
 
 </html>

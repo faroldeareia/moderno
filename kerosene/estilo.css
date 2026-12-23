@@ -1,0 +1,463 @@
+/*THIS IS A TWO COLUMN LAYOUT WITH FIXED-WIDTH COLUMNS 
+THAT ARE CENTERED IN THE BROWSER WINDOW*/
+  
+/*THIS TEMPLATE WORKS WELL IF YOU WILL HAVE LONG LINK LISTS IN VARIOUS CATEGORIES, BUTTONS
+  AND OTHER THINGS SUITED FOR FAIRLY NARROW SIDEBARS. THE LINE LENGTH IN THE MAIN SECTION 
+  IS EASY ON THE EYES AND THIS TEMPLATE LOOKS ABOUT THE SAME IN EVERY 
+  MONITOR*/   
+  
+/*THIS TEMPLATE DOES NOT WORK WELL IF YOU PLAN ON PUTTING REALLY BIG PICTURES 
+  IN YOUR ENTRIES (MORE THAN 500 PX OR SO) OR USE WIDE PICTURES OR CHAT BOXES 
+  (MORE THAN 190 PX OR SO)IN YOUR SIDEBARS*/
+
+/*THANKS TO GLISH.COM FOR TEMPLATE BASICS*/
+/*IMAGES IN HEADER USED WITH THE KIND PERMISSIO OF MARKUS GANN © http://www.begann.de*/
+
+	body {
+		 text-align:center;
+		 background:#3D5D6C linear-gradient(90deg,transparent calc(50% - 415px),#2B4757 calc(50% - 385px),#2B4757 calc(50% + 385px),transparent calc(50% + 415px));
+		 font-family:"Lucida Grande", "Trebuchet MS", Verdana, Arial, sans-serif;
+		 margin:0px; 
+		}
+
+	body input {
+         margin-left: .9em; 
+		}
+		
+a  { color:#CFF0EF; background: transparent; text-decoration: underline;} 
+a:link  { color: #CFF0EF; background: transparent;font-weight: normal;} 
+a:visited { color: #CFF0EF; background: transparent;font-weight: normal;} 
+a:active  { color: #EEEEEE; background: transparent;font-weight: normal;text-decoration: underline;}  
+a:hover { color: #EEEEEE; background: transparent; text-decoration: underline; font-weight: normal;}			
+	#container {
+		width:770px;
+		margin-right:auto;
+		margin-left:auto;
+		margin-top:1px;
+		padding:0px;
+		text-align:left;
+		background: #446372;
+		}
+		
+     #contentheader {
+		margin-left:0px;
+		margin-right:0px;
+		margin-bottom:0px;
+ 		background: transparent;
+		background-image: url("fjord2a.jpg"), linear-gradient(#8fb0bd 0%,#5d8090 45%,#36576a 62%,#2B4757 100%); /* foto: Markus Gann, www.begann.de; o degrade aparece se ela faltar */
+		background-position:  top center;
+		background-repeat: no-repeat;   
+		border-bottom: 2px solid #456879;
+		line-height: 1.2em;
+border-top: 1px solid #2B4757;
+border-bottom: 1px solid #2B4757;
+		}
+		
+	#contentleft {
+		width:200px;
+		float:left;
+		background:#446372;
+		margin: 0px;
+		}
+	
+	#contentmain {
+		width:550px;
+		background:transparent;
+		float:left;
+		background:#2B4757;
+		padding: 10px;
+		}
+	
+	#spacer30{width:30px;  float:left;
+ background:transparent}
+		
+	/* classi dei CONTENTHEADER STYLES*/
+
+.blogtitle {font: 2em "Lucida Grande", "Trebuchet MS", Verdana, Arial, sans-serif;
+		padding:0px;
+		margin:0px;
+		text-align:center;
+		color:#EEEEEE;
+		background: transparent;
+		height: 1.3em;
+		border: 0px none #2B4757;
+		}
+		
+ .blogdescription {font: .9em "Lucida Grande", "Trebuchet MS", Verdana, Arial, sans-serif;
+		font-weight: normal;
+		padding:23px 20px 0px 20px;
+		margin-top:0px;
+		margin-bottom:10px;
+		text-align:center;
+		background: transparent;
+		color:#EEEEEE;
+		}
+		
+      .blogtitle  a:link {	color: #EEEEEE;	text-decoration: none;	font-weight:normal;	}
+      .blogtitle  a:visited {	color: #EEEEEE;	text-decoration: none;	font-weight: normal;	}
+      .blogtitle  a:hover {	color: #EEEEEE;	text-decoration: none;	font-weight: normal;	}
+      .blogtitle  a:active {	color: #EEEEEE;	text-decoration: none;	font-weight: normal;	}
+       
+/* classi dei CONTENTLEFT CONTENTRIGHT STYLES*/
+
+	
+	#contentleft p { font: normal .71em "Lucida Grande", "Trebuchet MS", Verdana, Arial, sans-serif; 
+	                color: #213744; padding: 0px 10px; margin-bottom:20px; background:transparent}
+	#contentright p { font: normal .71em "Lucida Grande", "Trebuchet MS", Verdana, Arial, sans-serif; 
+	                 color: #213744; padding:0px 10px; background:transparent}
+		
+	
+	.section {background:transparent; margin-bottom: 20px; text-align:left;}
+      #section-c {background:transparent; margin-bottom: 20px; text-align:center}
+
+	
+	h2.sectiontitle {
+	padding-top: 5px;
+        padding-bottom: 3px;
+	font: .7em "Lucida Grande", "Trebuchet MS", Verdana, Arial, sans-serif;
+	color: #BCC9CA;
+	background: transparent;
+	text-align: center;
+	margin:0px 10px;
+	text-transform:uppercase;
+	letter-spacing:.2em;
+	border-bottom: 1px solid #2B4757;
+	}
+
+.blog-buttons {
+	text-align: left;
+	margin-left:48px;
+	}
+    
+ /* classi dei CONTENTMAIN STYLES*/    
+
+  #contentmain p { font: normal 1em "Lucida Grande", "Trebuchet MS", Verdana, Arial, sans-serif;
+                  color: #E0F3FC; padding:0px 10px 5px 10px ; background:transparent; margin:0px;}
+
+    
+  #contentmain ul {
+	list-style: square;
+	margin-top: 5px;
+	margin-bottom: 5px;
+	margin-left: 1em;
+	padding-left: 1em;
+	}
+
+ #contentmain li {
+	background: transparent;
+	font: .76em "Lucida Grande", "Trebuchet MS", Verdana, Arial, sans-serif;
+	color: #87B1BE;
+	}
+
+/*classi deL CODICE BLOGGER*/
+
+
+ .blogdateheader{
+	font: bold .7em "Lucida Grande", "Trebuchet MS", Verdana, Arial, sans-serif;
+	text-transform:uppercase;
+	letter-spacing:.2em;
+	background: transparent;
+	text-align: left;
+	color:#87B1BE;
+	padding: 5px 10px 10px 10px;
+	margin:0px;
+	}
+	
+	h5.itemtitle  {
+	background: transparent;
+	text-align: left;
+	font-style:normal; font-variant: normal; font-weight:normal; font-size: 1.3em; 
+	font-family:"Lucida Grande", "Trebuchet MS", Verdana, Arial, sans-serif;
+	color:#FDF5B3;
+	padding: 5px 0px 10px 10px;
+	margin:0px;
+	}	
+	
+  h4.data {
+	background:transparent ;
+	text-align: left;
+	padding: 10px 0px 10px 0px;
+	border-bottom: 1px solid #456879; 
+	font-style:normal; font-variant:normal; font-weight:normal; font-size:.7em; 
+	color:#87B1BE;
+	font-family: "Lucida Grande", "Trebuchet MS", Verdana, Arial, sans-serif; 
+	margin: 0px 20px 10px 10px;
+	}
+	
+	
+	#blog-pager div {
+	display: inline;
+	color: #87B1BE;
+	font-family: "Lucida Grande", "Trebuchet MS", Verdana, Arial, sans-serif;
+	font-size: .9em;
+	padding: 0px;
+	margin: 0px 0px 0px 5px ;
+	line-height: 1.2em;
+}
+     
+    #blog-pager a {text-decoration: underline;}
+    
+		 /*classi dei SAME-PAGE COMMENT STYLES*/ 
+
+.comment {
+  font-family: "Lucida Grande", "Trebuchet MS", Verdana, Arial, sans-serif;
+  border-bottom: 0px none #456879;
+  padding: .75em;
+  margin-top: 1em;
+  background:transparent;
+  width: 395px;
+}
+
+.comment-body {
+	text-align: left;
+	padding: .2em .0em .9em .0em ;
+	font-style:normal; font-variant:normal; font-weight:normal;
+	color:#E0F3FC;
+	font-family: "Lucida Grande", "Trebuchet MS", Verdana, Arial, sans-serif;
+	font-size:.9em; 
+	}
+.comment-body textarea {
+	margin-left: .9em;
+	}
+
+.comment-top {
+	background:transparent;
+	margin: 0px;
+	text-align: right;
+	padding-bottom:.7em;
+	border-bottom: 0px none #456879; 
+	font-style:normal; font-variant:normal; font-weight:normal;
+	font-size:.71em; 
+	color: #87B1BE;
+	font-family:"Lucida Grande", "Trebuchet MS", Verdana, Arial, sans-serif;
+}
+
+.comment-bottom {
+	background:transparent ;
+	text-align: left;
+	padding-top:.5em;
+	padding-bottom:.75em;
+	margin: 0px;
+	border-bottom: 1px solid #1E3440;
+	font-style:normal; font-variant:normal; font-weight:normal;
+	font-size:.71em; 
+	color: #87B1BE;
+	font-family:"Lucida Grande", "Trebuchet MS", Verdana, Arial, sans-serif;
+}
+
+.comment-tips {
+  background:transparent ;
+	text-align: left;
+	font-style:normal; font-variant:normal; font-weight:normal;
+	color: #87B1BE;
+	font-size:.71em; 
+	padding-left: .5em;
+	margin-left: .9em;
+	font-family: "Lucida Grande", "Trebuchet MS", Verdana, Arial, sans-serif;
+}	
+.comment-form-title {
+	background: #446372;
+	text-align: left;
+	padding-bottom: .3em;
+	padding-top: .3em;
+	padding-left: .5em;
+	padding-right: .4em;
+	margin-right: 2.1em;
+	margin-left: .9em;
+	border-top: 1px solid #1E3440;
+	border-bottom: 1px solid #1E3440;
+	font-style:normal; font-variant:normal; font-weight:bold;
+	color: #87B1BE;
+	font-family: "Lucida Grande", "Trebuchet MS", Verdana, Arial, sans-serif;
+	font-size:.71em; 
+}	
+
+.comment-form-user {
+	background:transparent ;
+	padding-top: .3em;
+	padding-left: .5em;
+	margin-left: .9em;
+	text-align: left;
+	font-size:.71em;
+	font-style:normal; font-variant:normal; font-weight:normal;
+	color: #87B1BE;
+	font-family: "Lucida Grande", "Trebuchet MS", Verdana, Arial, sans-serif;
+	line-height: 1.3em;
+}	
+
+.navigation {
+	background: #446372;
+	color: #2B4757;
+	font-weight: bold;
+	font-family: "Lucida Grande", "Trebuchet MS", Verdana, Arial, sans-serif;
+	font-size: .65em;
+	padding-top: 3px;
+	padding-bottom: 3px;
+	padding-left: 8px;
+	padding-right: 8px;
+	margin:5px 10px;
+	text-align: center;
+	border-top: 1px solid #2B4757;
+	border-bottom: 1px solid #2B4757;
+	line-height: 1.2em;
+}
+
+.prev {
+  float: left;
+  text-align: left;
+  width: 35%;
+}
+.next {
+  float: right;
+  text-align: right;
+  width: 35%;
+}
+.home {
+  text-align: center;
+}
+
+/* CLASSES FOR THE TAG <*$BlogRecentPhotos$> */
+
+
+#recent-photos {
+color: #E0F3FC;
+	background: transparent;
+        text-align: center;
+        margin:0px
+        padding: 10px 0px 15px 0px;
+}
+
+#recent-photos .title {
+color: #E0F3FC;
+  	font-family: "Lucida Grande", "Trebuchet MS", Verdana, Arial, sans-serif;
+        font-size: 9px;
+        padding-top: 4px;
+        padding-bottom: 10px;
+	}
+
+#recent-photos img {
+        padding: 4px;
+        background: transparent;
+        border: 1px solid #E0F3FC;
+}
+
+#recent-photos a {
+   text-align: left;
+	background:transparent;
+	color: #CFF0EF;
+	font: .8em  "Lucida Grande", "Trebuchet MS", Verdana, Arial, sans-serif;
+	letter-spacing: 0.09em;
+	font-weight:bold;
+	margin:0px;
+    text-decoration: underline;
+   padding: 0px 10px 0px 0;
+  	}
+
+#recent-photos a:hover {
+	color: #EEEEEE;
+  	}
+
+   /* CLASSES FOR THE TAG  <*$BlogPhotoAlbum$> */
+
+#album {
+   color: #CACFB9;
+   font-family: "Lucida Grande", "Trebuchet MS", Verdana, Arial, sans-serif;
+   font-size: 9px;
+   background: transparent;
+   text-decoration: underline;
+   text-align: center;
+}
+
+#album img {
+        padding: 4px;
+        background: transparent;
+        border: 1px solid #CACFB9;
+        }
+
+#album td {
+        text-align: center;
+        vertical-align: top;
+        }
+
+#album table {
+        text-align: center;
+        vertical-align: top;
+        }
+
+
+#album .title {
+  	font-family: "Lucida Grande", "Trebuchet MS", Verdana, Arial, sans-serif;
+        font-size: 9px;
+        padding-top: 4px;
+        padding-bottom: 10px;
+	}
+
+/* ******************************** */
+
+.album-link {
+color:#676C56;
+	}
+
+.album-link a:link {
+color:#676C56;
+	}
+
+
+#read-more { 
+        font-size: 9px;
+	padding-top: 4px;
+	padding-bottom: 4px;
+	padding-left: 8px;
+	padding-right: 8px;
+        margin-top: 4px;
+	margin-bottom: 4px;
+	text-align: center;
+        vertical-align: top;
+   }
+   
+.blog-members { 
+	padding: 0px 0px 3px 10px ;
+	font-size: .71em;
+   }
+
+#footer {
+	width:770px;
+	margin-right:auto;
+	margin-left:auto;
+	margin-bottom:auto;
+	padding:5px 0px 5px 0px;
+	text-align:left;
+	background: #3D5D6C;
+	color:#87B1BE;
+	font-size: 9px;
+	border-top: 1px solid #87B1BE;
+   }	
+
+
+/* ---- acrescimos da copia de museu (2026) ---- */
+#contentmain { color:#E0F3FC; overflow-wrap:break-word; }
+#container::after { content:""; display:block; clear:both; }
+#museu { background:#1E3440; color:#CFF0EF; font:12px/1.5 "Trebuchet MS",Verdana,Arial,sans-serif; padding:6px 12px; text-align:center; }
+.perdido { color:#87B1BE; font-size:.8em; font-style:italic; padding:10px; }
+.selo { display:inline-block; width:78px; border:1px solid #87B1BE; background:#2B4757; font:9px/13px Verdana,Arial,sans-serif; text-align:center; text-decoration:none; }
+ul.blog-buttons { list-style:none; padding:0; }
+#contentleft p { overflow-wrap:break-word; }
+@media (max-width:800px) {
+  /* celular: mantem as duas colunas, como no original, so que mais estreitas */
+  body { background:#3D5D6C; }
+  #container, #footer { width:100%; }
+  #container { display:grid; grid-template-columns:minmax(104px,28%) minmax(0,1fr); align-items:start; }
+  #contentheader, #footer { grid-column:1 / -1; }
+  #contentleft, #contentmain { float:none; width:auto; }
+  #contentmain { padding:8px 4px; }
+  #contentmain p, .corpo { font-size:15px; }
+  #contentmain p { padding:0 6px 5px; }
+  .blogdateheader { letter-spacing:.08em; padding:5px 6px 8px; }
+  h4.data { margin:0 6px 10px; }
+  .comment { width:auto; padding:.4em; }
+  .comment-form-title { margin:0 6px; }
+  #contentleft p { font-size:11.5px; line-height:1.35; padding:0 6px; }
+  #contentleft p a { display:inline-block; padding:4px 0; }
+  h2.sectiontitle { letter-spacing:.06em; margin:0 6px; }
+  ul.blog-buttons { margin:0; text-align:center; }
+}

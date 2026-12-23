@@ -39,5 +39,6 @@ User-agent: omgilibot
 User-agent: Webzio-Extended
 User-agent: ImagesiftBot
 Disallow: /contos/
+Disallow: /kerosene/
 
 Sitemap: https://faroldeareia.com/sitemap.xml

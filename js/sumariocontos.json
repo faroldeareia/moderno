@@ -318,5 +318,13 @@
     "title_en": "Invite",
     "filename_en": "../contos/convite_en.html",
     "category": "Sci-Fi"
+  },
+  {
+    "title": "Cento e Quatro",
+    "date": "22 de dezembro de 2026",
+    "filename": "../contos/cento.html",
+    "title_en": "One Hundred and Four",
+    "filename_en": "../contos/cento_en.html",
+    "category": "Microfiction"
   }
 ]

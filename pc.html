@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Museum | Farol de Areia</title>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;background:#050607;color:#9fb3bb;font:14px/1.4 "Trebuchet MS",Verdana,sans-serif}
+#sala{position:fixed;inset:0;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 45%,#1b2226 0,#0a0d0f 55%,#030404 100%)}
+#pc{--l:min(96vw,calc((100vh - 76px)*1.1917));--l:min(96vw,calc((100dvh - 76px)*1.1917));position:relative;width:var(--l);aspect-ratio:2518/2113;margin-bottom:30px;transition:transform .9s cubic-bezier(.6,0,.3,1);transform-origin:50% 47.5%}
+#pc>img{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;user-select:none}
+#tela{position:absolute;left:9.7%;top:8.1%;width:80.6%;height:78.8%;background:#07090a;overflow:hidden}
+#imagem{position:absolute;inset:0;background:#3D5D6C;transform:scale(0,.004);visibility:hidden}
+#imagem iframe{position:absolute;left:0;top:0;border:0;transform-origin:0 0;background:#3D5D6C}
+#vidro{position:absolute;inset:0;pointer-events:none;background:linear-gradient(125deg,rgba(255,255,255,.09) 0,rgba(255,255,255,.03) 28%,transparent 29%),radial-gradient(ellipse at center,transparent 62%,rgba(0,0,0,.38) 100%)}
+.on #vidro{background:repeating-linear-gradient(0deg,rgba(0,0,0,.10) 0 1px,transparent 1px 3px),linear-gradient(125deg,rgba(255,255,255,.05) 0,rgba(255,255,255,.015) 28%,transparent 29%),radial-gradient(ellipse at center,transparent 66%,rgba(0,0,0,.34) 100%)}
+.on #imagem{visibility:visible;transform:none;animation:liga .75s cubic-bezier(.2,.8,.3,1)}
+.off #imagem{visibility:visible;animation:desliga .45s ease-in forwards}
+@keyframes liga{0%{transform:scale(.002,.004);filter:brightness(3)}35%{transform:scale(1,.006);filter:brightness(3)}75%{transform:scale(1,1.02);filter:brightness(1.6)}100%{transform:none;filter:none}}
+@keyframes desliga{0%{transform:none}55%{transform:scale(1,.005);filter:brightness(2.4)}100%{transform:scale(0,.004);filter:brightness(2.4)}}
+#botao{position:absolute;left:80.5%;top:92.1%;width:max(44px,5%);aspect-ratio:1;transform:translate(-50%,-50%);background:none;border:0;padding:0;cursor:pointer;border-radius:50%}
+#botao::before{content:"";position:absolute;inset:0;margin:auto;width:calc(var(--l)*.021);aspect-ratio:1;border-radius:50%;box-shadow:0 0 0 2px rgba(255,170,60,.75),0 0 14px 4px rgba(255,150,40,.45);animation:pulsa 2.2s ease-in-out infinite}
+.on #botao::before{animation:none;box-shadow:0 0 0 1.5px rgba(110,255,150,.8),0 0 12px 3px rgba(70,255,120,.5)}
+#botao:focus-visible{outline:2px solid #cff0ef}
+@keyframes pulsa{50%{opacity:.35}}
+#pe{position:fixed;left:0;right:0;bottom:0;padding:8px 12px 12px;text-align:center}
+#pe a{color:#cff0ef}
+/* telas pequenas: a camera entra no monitor */
+.zoom #pc{transform:scale(var(--z,3))}
+.cheia #imagem{position:fixed;inset:0;z-index:9;animation:none}
+.cheia #sala{display:block}.cheia #pc{transform:none!important;transition:none;position:static;width:0;aspect-ratio:auto;margin:0}
+.cheia #pc>img,.cheia #botao,.cheia #vidro,.cheia #pe{display:none}
+.cheia #tela{position:static;overflow:visible}
+@media (prefers-reduced-motion:reduce){.on #imagem,.off #imagem,#botao::before{animation:none!important}#pc{transition:none}}
+</style>
+</head>
+<body>
+<div id="sala"><div id="pc">
+<div id="tela"><div id="imagem"><iframe title="Site antigo"></iframe></div><div id="vidro"></div></div>
+<img src="asset/pc-moldura.webp" alt="">
+<button id="botao" type="button" aria-label="Ligar o monitor"></button>
+</div></div>
+<div id="pe"><a href="log.html#museum">voltar ao Museum</a> · <a id="direto" href="kerosene/index.html">abrir sem o monitor</a></div>
+<script>
+/* SALAS DO MUSEU: para um site novo, acrescente uma linha aqui e um item na aba Museum do log.html */
+var SALAS={
+  kerosene:{nome:'Kerosene, 2005 a 2008',pagina:'kerosene/index.html'}
+};
+(function(){
+  var chave=location.hash.slice(1),sala=Object.prototype.hasOwnProperty.call(SALAS,chave)?SALAS[chave]:SALAS.kerosene;
+  var R=document.documentElement,C=R.classList,q=function(i){return document.getElementById(i)};
+  var tela=q('tela'),qd=document.querySelector('iframe'),bt=q('botao'),t=[];
+  function pequena(){return tela.clientWidth<520}
+  function ajusta(){
+    if(C.contains('cheia')){qd.style.cssText='width:100%;height:100%';return}
+    var l=830,e=tela.clientWidth/l;
+    qd.style.width=l+'px';qd.style.height=tela.clientHeight/e+'px';qd.style.transform='scale('+e+')';
+  }
+  function liga(){
+    if(!qd.getAttribute('src'))qd.src=sala.pagina;
+    ajusta();C.remove('off');C.add('on');bt.setAttribute('aria-label','Desligar o monitor');
+    if(pequena()){
+      R.style.setProperty('--z',Math.max(innerWidth/tela.clientWidth,innerHeight/tela.clientHeight));
+      t.push(setTimeout(function(){C.add('zoom')},1500),setTimeout(function(){C.remove('zoom');C.add('cheia');ajusta()},2400));
+    }
+  }
+  function desliga(){t.forEach(clearTimeout);t=[];C.remove('on','zoom');C.add('off');bt.setAttribute('aria-label','Ligar o monitor')}
+  bt.onclick=function(){C.contains('on')?desliga():liga()};
+  addEventListener('resize',ajusta);
+  qd.title=sala.nome;document.title=sala.nome+' | Farol de Areia';q('direto').href=sala.pagina;
+  addEventListener('hashchange',function(){location.reload()});
+  if(sala===SALAS[chave])setTimeout(liga,700);
+})();
+</script>
+</body>
+</html>
